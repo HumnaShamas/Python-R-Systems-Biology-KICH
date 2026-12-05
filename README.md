@@ -54,8 +54,20 @@ This project is an exploratory computational analysis. The identified differenti
 
 ## Author
 
-Bioinformatics and Biotechnology Student
+**Humna Shamas**
 
+BS Bioinformatics and Biotechnology  
+Government College University Faisalabad (GCUF)
 ## Data Source
 
 [The Cancer Genome Atlas (TCGA)](https://www.cancer.gov/ccg/research/genome-sequencing/tcga)
+## Research Results and Visualizations
+
+### 1. Principal Component Analysis (PCA)
+![PCA Plot](Figures/PCA_Plot.png)
+
+### 2. Differential Gene Expression Analysis
+![Volcano Plot](Figures/Volcano_Plot.png)
+
+### 3. Gene Ontology Biological Process Enrichment
+![GO Enrichment Plot](Figures/GO_Enrichment_Plot.png)
