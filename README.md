@@ -43,6 +43,12 @@ This project demonstrates an integrated computational workflow using Python and 
 - `KICH_Systems_Biology_Analysis.ipynb` — Research notebook.
 - `kich_analysis.py` — Python quantitative analysis script.
 - `Figures/` — PCA, volcano plot, and GO enrichment visualizations.
+- ## Repository Contents
+
+- [Research Notebook (IPYNB)](KICH_Systems_Biology_Analysis.ipynb)
+- [Research Notebook (PDF)](KICH_Systems_Biology_Analysis.pdf)
+- [Python Analysis Script](kich_analysis.py)
+- [Research Figures](Figures/)
 
 ## Reproducibility
 
