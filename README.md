@@ -64,8 +64,7 @@ Government College University Faisalabad (GCUF)
 ## Research Results and Visualizations
 
 ### 1. Principal Component Analysis (PCA)
-![PCA Plot](Figures/PCA%20plot.png)
-
+![PCA Plot](Figures/PCA%20plot..png)
 ### 2. Differential Gene Expression Analysis
 ![Volcano Plot](Figures/Volcano%20Plot.png)
 
